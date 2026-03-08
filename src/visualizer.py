@@ -1,3 +1,5 @@
+# Must handle the maze to use seed from config.txt (already generator handles seed)
+
 import curses
 import random
 import time
